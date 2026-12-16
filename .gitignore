@@ -1,0 +1,49 @@
+# Dependências
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build
+.next/
+frontend/.next/
+backend/.next/
+dist/
+build/
+
+# Env (NUNCA commitar)
+.env
+.env.local
+.env.development
+.env.development.local
+.env.production
+.env.production.local
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+!*.env.example
+
+# Backups gerados pelos scripts
+*.bak
+*.backup
+
+# Uploads (ficam só na VPS)
+backend/public/uploads/
+frontend/public/uploads/
+backend/uploads/
+
+# Logs
+*.log
+logs/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Cache
+.cache/
+*.tsbuildinfo

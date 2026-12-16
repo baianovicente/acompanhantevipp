@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-dark: #0B0B0B;
+    --color-dark-light: #121212;
+    --color-gold: #D4AF37;
+    --color-gold-dark: #C5A059;
+    --color-gold-light: #E8C84A;
+  }
+
+  body {
+    background-color: var(--color-dark);
+    color: white;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background-color: var(--color-dark-light);
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--color-gold);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-gold-dark);
+  }
+}
+
+@layer components {
+  .glass-effect {
+    background-color: rgba(18, 18, 18, 0.8);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+  }
+  
+  .gold-gradient {
+    background: linear-gradient(135deg, #D4AF37 0%, #C5A059 50%, #A8892E 100%);
+  }
+  
+  .gold-text {
+    background: linear-gradient(135deg, #D4AF37 0%, #C5A059 50%, #A8892E 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .input-dark {
+    background-color: var(--color-dark-light);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: white;
+    transition: all 0.3s;
+  }
+  .input-dark:focus {
+    outline: none;
+    border-color: var(--color-gold);
+    box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+  }
+  
+  .btn-gold {
+    background: linear-gradient(135deg, #D4AF37 0%, #C5A059 50%, #A8892E 100%);
+    color: #0B0B0B;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.25);
+  }
+  .btn-gold:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+  }
+  
+  .btn-outline-gold {
+    border: 2px solid var(--color-gold);
+    color: var(--color-gold);
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: all 0.3s;
+  }
+  .btn-outline-gold:hover {
+    background-color: var(--color-gold);
+    color: #0B0B0B;
+    transform: scale(1.05);
+  }
+}
