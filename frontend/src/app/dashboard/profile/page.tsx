@@ -11,6 +11,7 @@ import {
 import api from '@/lib/api' // ✅ USANDO O api CONFIGURADO
 import Header from '@/components/common/Header'
 import Footer from '@/components/common/Footer'
+import ProfilePhotosManager from '@/components/dashboard/ProfilePhotosManager'
 
 export default function EditProfilePage() {
   const router = useRouter()
@@ -253,6 +254,8 @@ export default function EditProfilePage() {
               </button>
             </div>
           )}
+
+          <ProfilePhotosManager />
 
           <form onSubmit={handleSubmit} className="space-y-6">
             <div>
